@@ -1,0 +1,5 @@
+Model,Best parameters,CV macro-F1 (train),Test accuracy,Test macro precision,Test macro recall,Test macro F1,Test weighted F1,Selected
+Multinomial Naive Bayes,"{'alpha': 0.1, 'fit_prior': False}",0.4991,0.9099,0.5358,0.5767,0.5535,0.9162,False
+Logistic Regression,{'C': 10},0.5194,0.9259,0.5269,0.4773,0.4972,0.9187,True
+Linear SVM,{'C': 1},0.5053,0.9339,0.5569,0.4356,0.4698,0.9188,False
+Decision Tree,"{'max_depth': None, 'min_samples_leaf': 1}",0.4138,0.8632,0.3865,0.4208,0.3976,0.8777,False

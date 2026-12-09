@@ -1,0 +1,46 @@
+=== Multinomial Naive Bayes ===
+              precision    recall  f1-score   support
+
+    Negative      0.455     0.526     0.488        19
+     Neutral      0.188     0.257     0.217        35
+    Positive      0.965     0.947     0.956       823
+
+    accuracy                          0.910       877
+   macro avg      0.536     0.577     0.554       877
+weighted avg      0.923     0.910     0.916       877
+
+
+=== Logistic Regression ===
+              precision    recall  f1-score   support
+
+    Negative      0.400     0.316     0.353        19
+     Neutral      0.227     0.143     0.175        35
+    Positive      0.954     0.973     0.963       823
+
+    accuracy                          0.926       877
+   macro avg      0.527     0.477     0.497       877
+weighted avg      0.913     0.926     0.919       877
+
+
+=== Linear SVM ===
+              precision    recall  f1-score   support
+
+    Negative      0.556     0.263     0.357        19
+     Neutral      0.167     0.057     0.085        35
+    Positive      0.949     0.987     0.967       823
+
+    accuracy                          0.934       877
+   macro avg      0.557     0.436     0.470       877
+weighted avg      0.909     0.934     0.919       877
+
+
+=== Decision Tree ===
+              precision    recall  f1-score   support
+
+    Negative      0.118     0.211     0.151        19
+     Neutral      0.096     0.143     0.115        35
+    Positive      0.946     0.909     0.927       823
+
+    accuracy                          0.863       877
+   macro avg      0.386     0.421     0.398       877
+weighted avg      0.894     0.863     0.878       877

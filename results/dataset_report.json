@@ -1,0 +1,35 @@
+{
+  "rows_raw": 5000,
+  "columns_in_file": 24,
+  "missing_text": 0,
+  "missing_rating": 0,
+  "missing_title": 13,
+  "duplicate_rows_on_used_columns": 187,
+  "duplicate_review_texts": 615,
+  "rating_counts_raw": {
+    "1": 63,
+    "2": 54,
+    "3": 197,
+    "4": 1208,
+    "5": 3478
+  },
+  "rows_after_cleaning": 4384,
+  "class_counts": {
+    "Negative": 95,
+    "Neutral": 175,
+    "Positive": 4114
+  },
+  "train_size": 3507,
+  "test_size": 877,
+  "test_class_counts": {
+    "Negative": 19,
+    "Neutral": 35,
+    "Positive": 823
+  },
+  "selected_model": "Logistic Regression",
+  "selected_macro_f1_95ci": [
+    0.407,
+    0.575
+  ],
+  "model_has_predict_proba": true
+}
