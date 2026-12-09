@@ -5,8 +5,9 @@ A multiclass NLP project. It reads an Amazon review and predicts whether it is *
 - **Dataset:** Datafiniti, *Consumer Reviews of Amazon Products*, https://www.kaggle.com/datasets/datafiniti/consumer-reviews-of-amazon-products (file used: `Datafiniti_Amazon_Consumer_Reviews_of_Amazon_Products.csv`, 5,000 reviews)
 - **Input column:** `reviews.text`
 - **Target column:** `sentiment`, built from `reviews.rating` (1-2 stars = Negative, 3 = Neutral, 4-5 = Positive)
-- **Live app:** add your Streamlit link here
-- **GitHub:** add your repository link here
+- **Live app:** amazonreviewsentiment.streamlit.app/
+- **GitHub:** github.com/Aleena154/Amazon_Review_Sentiment.git<img width="883" height="80" alt="image" src="https://github.com/user-attachments/assets/7691325c-b42f-435f-8d12-58ec598838c9" />
+
 
 ## What is in this folder
 
